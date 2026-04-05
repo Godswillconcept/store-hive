@@ -1,0 +1,71 @@
+# E-Commerce Project Root .gitignore
+# =====================================
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# IDE Files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+*.code-workspace
+*.sublime-*
+
+# Log files
+*.log
+logs/
+log/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# Environment variables (CRITICAL - contains secrets)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.test
+.env.production
+!.env.example
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+!e-commerce.sql
+
+# Build artifacts
+dist/
+build/
+out/
+*.zip
+*.tar.gz
+
+# Dependencies (should be installed via package manager)
+node_modules/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
